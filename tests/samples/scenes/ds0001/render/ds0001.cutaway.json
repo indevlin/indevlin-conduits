@@ -1,0 +1,13 @@
+{
+ "format": "cutaway-scene",
+ "version": 1,
+ "made_by": "cutaway 20261218",
+ "project": {"id": "dockside", "name": "Dockside", "subtitle": ""},
+ "scene": {"id": "ds0001", "number": 1, "title": "The night shift", "description": "Customs, after dark."},
+ "tags": [],
+ "cast": [{"id": "hana", "name": "Hana", "lines": 2}],
+ "films": [{"target": "youtube", "service": "youtube", "file": "ds0001.mp4", "width": 1920, "height": 1080}],
+ "links": [],
+ "poster": {"file": "ds0001-poster.jpg", "width": 1280, "height": 720},
+ "images": []
+}

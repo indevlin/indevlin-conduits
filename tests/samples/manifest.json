@@ -1,0 +1,109 @@
+{
+  "game_id": "loot_grind",
+  "title": "Loot Grind",
+  "tagline": "Runs and drops",
+  "version": "0.1.0",
+  "igs_version": "20261209",
+  "package_name": "com.example.lootgrind",
+  "developer": "Example",
+  "world_provider": "world-run",
+  "authority": "local",
+  "modules": [
+    "core",
+    "content",
+    "time",
+    "authority",
+    "persist",
+    "net",
+    "entity",
+    "attributes",
+    "skills",
+    "items",
+    "inventory",
+    "loot",
+    "crafting",
+    "upgrade",
+    "combat",
+    "effects",
+    "economy",
+    "progression",
+    "storage",
+    "world-run",
+    "automation",
+    "monetization"
+  ],
+  "quality": {
+    "min": 0,
+    "max": 1000,
+    "tier_floors": [
+      0,
+      125,
+      250,
+      400,
+      550,
+      700,
+      825,
+      935
+    ],
+    "tier_keys": [
+      "quality.crude",
+      "quality.poor",
+      "quality.common",
+      "quality.fine",
+      "quality.superior",
+      "quality.exceptional",
+      "quality.masterwork",
+      "quality.legendary"
+    ],
+    "value_floor_multiplier": 0.25,
+    "value_range_multiplier": 2.75,
+    "value_exponent": 1.7
+  },
+  "check": {
+    "base_chance": 55,
+    "margin_scale": 1.8,
+    "chance_floor": 1,
+    "chance_ceiling": 97,
+    "exceptional_band": 12,
+    "partial_band": 18,
+    "critical_band": 8
+  },
+  "crafting": {
+    "input_quality_share": 0.7,
+    "skill_quality_share": 0.3,
+    "margin_quality_scale": 3,
+    "quality_target_penalty": 22,
+    "baseline_tier_index": 2,
+    "exceptional_quality_bonus": 90,
+    "partial_quality_penalty": -140,
+    "failure_quality_penalty": -400,
+    "base_variance": 55,
+    "variance_tighten_margin": 25,
+    "variance_tighten_factor": 0.55
+  },
+  "skill_budget": 500,
+  "attribute_budget": 225,
+  "offline_cap_hours": 2,
+  "content_paths": [
+    "./content"
+  ],
+  "default_locale": "en",
+  "lexicon": {
+    "world.session": "Descent",
+    "world.node": "Chamber",
+    "crafting.station": "Anvil",
+    "storage.bank": "Hoard"
+  },
+  "features": {
+    "crafting": true,
+    "upgrading": true,
+    "quests": false,
+    "shop": true,
+    "automation": true,
+    "shop_refresh_hours": 2
+  },
+  "presentation": {
+    "icon_asset": "app_icon",
+    "accent_color": "#d0583c"
+  }
+}

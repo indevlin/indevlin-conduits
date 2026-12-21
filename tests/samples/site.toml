@@ -1,0 +1,30 @@
+# Website settings. Edited by the application; safe to edit by hand.
+
+format = 1
+title = "Larkfield"
+base_url = "https://larkfield.example/"
+theme = "webcomic"
+language = "en-us"
+robots = true
+timezone = "America/Chicago"
+plugins = ["brand", "catalog"]
+
+[taxonomies]
+category = "categories"
+tag = "tags"
+
+[deploy]
+host = "example.com"
+path = "/var/www/larkfield"
+
+[owner]
+name = "Larkfield"
+email = "hi@larkfield.example"
+
+[[menu]]
+name = "Home"
+url = "/"
+
+[[menu]]
+name = "Comic"
+url = "/comic/"

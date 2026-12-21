@@ -1,0 +1,13 @@
+# Catalog categories, in order. Edited by the application; safe to edit by hand.
+# kind (top level): software | made-to-order | general
+
+format = 1
+
+[categories.Software]
+kind = "software"
+description = "Apps and games."
+
+[categories."Software/Wear OS"]
+
+[categories.Catalog]
+kind = "made-to-order"
