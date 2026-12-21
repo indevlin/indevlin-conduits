@@ -4,7 +4,7 @@ Last updated: 20261221
 
 ---
 
-## Unreleased
+## Released in 20261221
 
 ### Added
 - `common`: TOML reading and writing, front matter (`DocFile`), files written whole, text rules, and format stamps (`FormatError`, `check_write`).
