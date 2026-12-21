@@ -4,6 +4,11 @@ Last updated: 20261221
 
 ---
 
+## Unreleased
+
+### Changed: workflows
+- Tests run on Linux and Windows, no longer on macOS.
+
 ## Released in 20261221
 
 ### Changed: workflows
